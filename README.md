@@ -21,3 +21,4 @@ cp -R <skill-name> <your-repo>/.claude/skills/
 | Skill | Description |
 |-------|-------------|
 | [codex-review](codex-review/SKILL.md) | Ask Codex CLI (gpt-5.5) for an independent code review of uncommitted changes, a branch diff, a commit, or a specific implementation. |
+| [codex-delegate](codex-delegate/SKILL.md) | Delegate token-expensive grunt work to Codex CLI (ChatGPT) as a subagent — Claude writes the spec, reviews the output, and iterates until it meets the bar. |
